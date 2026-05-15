@@ -1,1 +1,1 @@
-# practice
+a=input("enter a number")
